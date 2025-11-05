@@ -1,0 +1,95 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints
+
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Data files
+data/raw/*.csv
+data/processed/*.csv
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+
+# Environment
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Keep directory structure
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Reports and outputs
+reports/figures/*.png
+reports/figures/*.jpg
+reports/figures/*.pdf
+dashboards/tableau_exports/*.csv
+dashboards/tableau_exports/*.xlsx
+
+# Keep directory structure
+!reports/figures/.gitkeep
+!dashboards/tableau_exports/.gitkeep
+
+# Models
+*.pkl
+*.joblib
+*.h5
+*.model
+
+# Logs
+*.log
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Temporary files
+*.tmp
+*.temp
+~$*
+
+# Excel
+*.xlsx
+!**/tableau_exports/*.xlsx
